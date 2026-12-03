@@ -1,149 +1,450 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inteligencia Artificial para la Ingeniería Aeroespacial</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            color: #333;
-        }
-        .header-background {
-            background-image: url('assets/images/background-course-image.png');
-            background-size: cover;
-            background-position: center;
-            height: 250px;
-        }
-        .header-bar {
-            background-color: #00509E;
-            color: white;
-            display: flex;
-            align-items: center;
-            padding: 20px;
-        }
-        .header-bar img {
-            max-width: 200px; /* Logos más grandes */\n            margin-right: 20px;
-        }
-        .header-title {
-            flex-grow: 1;
-            text-align: left;
-            font-size: 2rem;
-            font-weight: bold;
-            margin-left: 50px; /* Ajuste del título para centrarlo mejor */
-        }
-        nav {
-            text-align: center;
-            margin: 1rem 0;
-            background-color: #00509E;
-            color: white;
-            padding: 10px 0;
-        }
-        nav a {
-            margin: 0 15px;
-            text-decoration: none;
-            color: white;
-            font-weight: bold;
-        }
-        .container {
-            padding: 20px;
-            max-width: 900px;
-            margin: auto;
-        }
-        .module {
-            margin-bottom: 30px;
-        }
-        .module .gif-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 10px;
-        }
-        .module .gif-container img {
-            max-width: 45%;
-            height: auto;
-        }
-        footer {
-            background-color: #f4f4f4;
-            color: #333;
-            text-align: center;
-            padding: 1rem 0;
-            margin-top: 30px;
-            border-top: 1px solid #ddd;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Título de Experto en Inteligencia Artificial para la Ingeniería Aeroespacial · UPM</title>
+  <meta name="description" content="Título de Experto UPM (15 ECTS, 90 horas). Aprende desde cero a aplicar IA a la ingeniería aeroespacial: CFD y FEM, aprendizaje por refuerzo e IA generativa. 100% online, febrero–mayo 2027.">
+  <meta name="theme-color" content="#0B1B3A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Inteligencia Artificial para la Ingeniería Aeroespacial · Título de Experto UPM">
+  <meta property="og:description" content="15 ECTS · 100% online · Desde cero, Python incluido. Edición febrero–mayo 2027. Preinscripción abierta.">
+  <meta property="og:url" content="https://aiaerospace.github.io/curso-ia-aeroespacial/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230B1B3A'/%3E%3Cpath d='M7 24 C11 15 21 13 34 20 C23 25 14 27 7 24Z' fill='none' stroke='%235EC8F2' stroke-width='2'/%3E%3Cpath d='M7 24 C11 15 21 13 34 20' fill='none' stroke='%23F26B1D' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-background"></div>
-    <div class="header-bar">
-        <img src="assets/images/university-logo.png" alt="Logo Universidad">
-        <img src="assets/images/school-logo.png" alt="Logo Escuela">
-        <div class="header-title">Inteligencia Artificial para la Ingeniería Aeroespacial</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#13294F"/><path d="M7 24 C11 15 21 13 34 20 C23 25 14 27 7 24Z" fill="none" stroke="#5EC8F2" stroke-width="1.8"/><path d="M7 24 C11 15 21 13 34 20" fill="none" stroke="#F26B1D" stroke-width="2.6" stroke-linecap="round"/></svg>
+        <span class="brand-text"><strong>IA Aeroespacial</strong><span>Título de Experto · UPM</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#titulo">El título</a></li>
+          <li><a href="#programa">Programa</a></li>
+          <li><a href="#profesorado">Profesorado</a></li>
+          <li><a href="#preinscripcion">Información</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta" href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/TitulosPropios/DiplomaExperto?id=1400&amp;fmt=detail" target="_blank" rel="noopener">Preinscríbete</a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
+  </header>
 
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="professors.html">Profesorado</a>
-        <a href="contact.html">Contacto</a>
-    </nav>
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero blueprint" aria-labelledby="hero-title">
+      <div class="hero-year" aria-hidden="true">2027</div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">Título de Experto UPM · Edición 2027</span>
+            <h1 id="hero-title">Inteligencia Artificial para la Ingeniería <em>Aeroespacial</em></h1>
+            <p class="hero-lead">Aprende desde cero a aplicar IA a problemas reales del sector: simulación de fluidos y estructuras, sistemas autónomos e IA generativa. Con profesorado de la ETSIAE-UPM.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/TitulosPropios/DiplomaExperto?id=1400&amp;fmt=detail" target="_blank" rel="noopener">
+                Preinscríbete ahora
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="#programa">Ver el programa</a>
+            </div>
+            <ul class="hero-chips">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>100% online</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Clases grabadas</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Desde cero, Python incluido</li>
+            </ul>
+          </div>
 
+          <div class="hero-visual">
+            <svg class="cfd" viewBox="20 30 700 250" role="img" aria-label="Perfil alar con mapa de presiones y líneas de corriente, conectado a una red neuronal">
+              <g fill="none" stroke="#5EC8F2" stroke-width="1.2" stroke-linecap="round">
+                <path d="M0 40 C200 40 280 38 380 34 S620 42 794 46" opacity=".25"/>
+                <path d="M0 70 C200 70 260 64 370 56 S620 70 794 76" opacity=".35"/>
+                <path d="M0 100 C190 100 240 88 350 80 S610 98 794 104" opacity=".5"/>
+                <path d="M0 126 C180 126 230 112 330 104 S600 124 794 130" opacity=".7"/>
+                <path d="M0 184 C180 184 240 196 340 198 S600 184 794 180" opacity=".7"/>
+                <path d="M0 212 C190 212 250 224 350 226 S610 210 794 206" opacity=".5"/>
+                <path d="M0 240 C200 240 270 250 370 252 S620 236 794 232" opacity=".35"/>
+                <path d="M0 268 C200 268 280 276 380 276 S620 264 794 260" opacity=".25"/>
+              </g>
+              <ellipse cx="310" cy="155" rx="200" ry="110" fill="#173A6B" opacity=".75"/>
+              <ellipse cx="310" cy="155" rx="148" ry="82" fill="#1F5A96" opacity=".85"/>
+              <ellipse cx="310" cy="155" rx="104" ry="58" fill="#2C86C4"/>
+              <ellipse cx="310" cy="155" rx="68" ry="38" fill="#5EC8F2"/>
+              <ellipse cx="310" cy="155" rx="40" ry="24" fill="#FDBA8C"/>
+              <ellipse cx="310" cy="155" rx="21" ry="14" fill="#F26B1D"/>
+              <ellipse cx="306" cy="155" rx="8" ry="6" fill="#D93A1E"/>
+              <path d="M300 155 C314 121 430 110 640 156 C450 174 330 182 300 155 Z" fill="#0B1B3A" stroke="#fff" stroke-width="1.6"/>
+              <path d="M330 142 L348 166 L370 132 L392 170 L416 128 L440 170 L464 132 L488 166 L512 138 L536 162 L560 144 L584 157 L608 150" fill="none" stroke="#5EC8F2" stroke-width=".9" opacity=".6"/>
+              <path d="M300 155 C314 121 430 110 640 156" fill="none" stroke="#F26B1D" stroke-width="2.6" stroke-linecap="round"/>
+              <g stroke="#fff" stroke-width=".9" opacity=".55">
+                <path d="M52 95 L118 70 M52 95 L118 125 M52 95 L118 180 M52 155 L118 70 M52 155 L118 125 M52 155 L118 180 M52 155 L118 235 M52 215 L118 125 M52 215 L118 180 M52 215 L118 235 M118 70 L184 155 M118 125 L184 155 M118 180 L184 155 M118 235 L184 155"/>
+              </g>
+              <line x1="184" y1="155" x2="292" y2="155" stroke="#F26B1D" stroke-width="1.6" stroke-dasharray="4 4"/>
+              <g fill="#0B1B3A" stroke="#5EC8F2" stroke-width="1.8">
+                <circle cx="52" cy="95" r="7"/><circle cx="52" cy="155" r="7"/><circle cx="52" cy="215" r="7"/>
+                <circle cx="118" cy="70" r="7"/><circle cx="118" cy="125" r="7"/><circle cx="118" cy="180" r="7"/><circle cx="118" cy="235" r="7"/>
+              </g>
+              <circle cx="184" cy="155" r="9" fill="#F26B1D"/>
+              <g font-family="JetBrains Mono, monospace" font-size="13" fill="#9BDCF7">
+                <text x="400" y="250">Re = 6·10⁶</text>
+                <text x="652" y="184">α = 4°</text>
+                <text x="232" y="56">Cp</text>
+              </g>
+              <path d="M250 60 L292 132" stroke="#9BDCF7" stroke-width="1"/>
+            </svg>
+            <div class="seal" aria-label="15 créditos ECTS, 90 horas">
+              <strong>15</strong><span>ECTS</span><small>90 horas</small>
+            </div>
+          </div>
+        </div>
+
+        <dl class="facts">
+          <div class="fact"><dt>Fechas</dt><dd><strong>Feb – May 2027</strong><span>Fechas estimadas</span></dd></div>
+          <div class="fact"><dt>Horario</dt><dd><strong>Martes y jueves</strong><span>De 16:00 a 19:00 h</span></dd></div>
+          <div class="fact"><dt>Modalidad</dt><dd><strong>100% online</strong><span>Todas las clases se graban</span></dd></div>
+          <div class="fact"><dt>Precio</dt><dd><strong>1.500 €</strong><span>Título de Experto UPM</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- EL TÍTULO -->
+    <section class="section" id="titulo" aria-labelledby="titulo-h">
+      <div class="container about-grid">
+        <div>
+          <div class="section-head">
+            <span class="kicker">El título</span>
+            <h2 id="titulo-h">La IA que está transformando la ingeniería, aplicada a tu sector</h2>
+          </div>
+          <div class="about-text">
+            <p>El <strong>Título de Experto en Inteligencia Artificial para la Ingeniería Aeroespacial</strong> forma a estudiantes de máster y profesionales del sector que quieren iniciarse y profundizar en las tecnologías de IA que están revolucionando todos los campos de la ingeniería.</p>
+            <p>Consta de <strong>15 créditos ECTS (90 horas)</strong> divididos en dos bloques, <strong>Fundamentos</strong> y <strong>Aplicaciones</strong>, con una metodología basada en la práctica para afrontar los retos reales que plantea la industria.</p>
+          </div>
+        </div>
+        <div class="highlights">
+          <div class="highlight">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></div>
+            <div><h3>Desde cero</h3><p>No necesitas experiencia previa en programación: empezamos por Python y llegamos hasta los modelos más avanzados.</p></div>
+          </div>
+          <div class="highlight">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+            <div><h3>Enfoque práctico</h3><p>La evaluación se realiza exclusivamente mediante trabajos sobre problemas reales de la industria.</p></div>
+          </div>
+          <div class="highlight">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4M10 9l4 2-4 2z"/></svg></div>
+            <div><h3>Compatible con tu trabajo</h3><p>Clases online los martes y jueves por la tarde, y todas quedan grabadas para verlas cuando quieras.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMA -->
+    <section class="section section-alt" id="programa" aria-labelledby="programa-h">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Programa</span>
+          <h2 id="programa-h">Seis módulos, de los fundamentos a las aplicaciones</h2>
+          <p>Primero construyes una base sólida en Python, Machine Learning y Deep Learning. Después la aplicas a simulación, sistemas autónomos e IA generativa.</p>
+        </div>
+
+        <div class="block-title"><h3>Bloque de Fundamentos</h3><span>6 ECTS</span></div>
+        <div class="modules">
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">01</span>
+              <pre class="code-card" aria-label="Ejemplo de código Python"><span class="k">import</span> numpy <span class="k">as</span> np
+<span class="k">import</span> pandas <span class="k">as</span> pd
+
+<span class="c"># Coeficiente de sustentación</span>
+df = pd.<span class="f">read_csv</span>(<span class="s">"polar.csv"</span>)
+cl = df[<span class="s">"CL"</span>].<span class="f">to_numpy</span>()
+alpha = np.<span class="f">radians</span>(df[<span class="s">"alpha"</span>])
+<span class="f">print</span>(cl.<span class="f">max</span>())</pre>
+            </div>
+            <div class="module-body">
+              <span class="ects">2 ECTS</span>
+              <h4>Python para Ciencia de Datos</h4>
+              <p>Las bases del lenguaje más usado en IA y su aplicación al análisis, manipulación y visualización de datos científicos y de ingeniería.</p>
+              <ul class="tags"><li>NumPy</li><li>Pandas</li><li>Polars</li><li>SciPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
+            </div>
+          </article>
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">02</span>
+              <video muted loop playsinline preload="none" poster="assets/media/ml.jpg" aria-hidden="true"><source src="assets/media/ml.mp4" type="video/mp4"></video>
+            </div>
+            <div class="module-body">
+              <span class="ects">2 ECTS</span>
+              <h4>Introducción al Machine Learning</h4>
+              <p>Cómo los modelos aprenden de los datos para detectar patrones y hacer predicciones: regresión, clasificación y árboles de decisión, con ejercicios sobre problemas de ingeniería.</p>
+              <ul class="tags"><li>scikit-learn</li><li>Regresión</li><li>Clasificación</li></ul>
+            </div>
+          </article>
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">03</span>
+              <video muted loop playsinline preload="none" poster="assets/media/dl.jpg" aria-hidden="true"><source src="assets/media/dl.mp4" type="video/mp4"></video>
+            </div>
+            <div class="module-body">
+              <span class="ects">2 ECTS</span>
+              <h4>Introducción al Deep Learning</h4>
+              <p>Redes neuronales profundas para imágenes, texto y series temporales: redes convolucionales (CNN) y recurrentes (RNN), implementadas y entrenadas en PyTorch.</p>
+              <ul class="tags"><li>PyTorch</li><li>CNN</li><li>RNN</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="block-title"><h3>Bloque de Aplicaciones</h3><span>9 ECTS</span></div>
+        <div class="modules">
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">04</span>
+              <video muted loop playsinline preload="none" poster="assets/media/sim-modulo.jpg" aria-hidden="true"><source src="assets/media/sim-modulo.mp4" type="video/mp4"></video>
+            </div>
+            <div class="module-body">
+              <span class="ects">3 ECTS</span>
+              <h4>IA para Modelado y Simulación</h4>
+              <p>IA aplicada a la Dinámica de Fluidos Computacional (CFD) y a los Elementos Finitos (FEM): simulaciones más rápidas y precisas, y modelado de fenómenos complejos con casos prácticos.</p>
+              <ul class="tags"><li>CFD</li><li>FEM</li><li>Modelos sustitutos</li></ul>
+            </div>
+          </article>
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">05</span>
+              <video muted loop playsinline preload="none" poster="assets/media/rl-3.jpg" aria-hidden="true"><source src="assets/media/rl-3.mp4" type="video/mp4"></video>
+            </div>
+            <div class="module-body">
+              <span class="ects">3 ECTS</span>
+              <h4>Deep Reinforcement Learning</h4>
+              <p>Sistemas que aprenden a decidir interactuando con su entorno: navegación autónoma de UAVs, control de aerogeneradores o conducción autónoma, en entornos simulados.</p>
+              <ul class="tags"><li>UAVs</li><li>Control</li><li>Entornos simulados</li></ul>
+            </div>
+          </article>
+          <article class="module">
+            <div class="module-media">
+              <span class="module-num">06</span>
+              <video muted loop playsinline preload="none" poster="assets/media/gen.jpg" aria-hidden="true"><source src="assets/media/gen.mp4" type="video/mp4"></video>
+            </div>
+            <div class="module-body">
+              <span class="ects">3 ECTS</span>
+              <h4>IA Generativa</h4>
+              <p>Transformers (la base de ChatGPT) y modelos de difusión, junto con técnicas prácticas como prompting, RAG y LangChain para resolver problemas de ingeniería.</p>
+              <ul class="tags"><li>LLMs</li><li>Transformers</li><li>Difusión</li><li>RAG</li><li>LangChain</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALIDAS -->
+    <section class="section career blueprint" aria-labelledby="career-h">
+      <div class="container career-grid">
+        <div>
+          <div class="section-head" style="margin-bottom: 32px">
+            <span class="kicker">Aplicación al mercado laboral</span>
+            <h2 id="career-h">Preparado para los proyectos de IA del sector</h2>
+            <p>Trabajarás en proyectos que simulan retos auténticos de la ingeniería y adquirirás las habilidades para integrarte en equipos multidisciplinares de IA.</p>
+          </div>
+          <ul class="areas">
+            <li>Diseño aeronáutico</li>
+            <li>Simulación avanzada</li>
+            <li>Optimización de estructuras y sistemas</li>
+            <li>Análisis de datos complejos</li>
+          </ul>
+          <p class="companies">El curso abre la puerta a colaborar en proyectos innovadores de empresas como <strong>Airbus, GMV, Sener Aeroespacial e Indra</strong>, y de startups que impulsan la IA aplicada.</p>
+        </div>
+        <div class="career-video">
+          <video muted loop playsinline preload="none" poster="assets/media/sim-estela.jpg" aria-hidden="true"><source src="assets/media/sim-estela.mp4" type="video/mp4"></video>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESORADO -->
+    <section class="section" id="profesorado" aria-labelledby="prof-h">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Profesorado</span>
+          <h2 id="prof-h">Aprende con investigadores y profesionales de la IA</h2>
+          <p>Un equipo de la ETSIAE-UPM que combina investigación de primer nivel en simulación e IA con experiencia en proyectos para la industria.</p>
+        </div>
+        <div class="faculty">
+          <article class="person director">
+            <div class="person-head"><div class="avatar" aria-hidden="true">IG</div><div><h3>Ignacio Gómez Pérez</h3><div class="role">Director del Título</div></div></div>
+            <p>Doctor en Ingeniería Aeroespacial por la UPM y profesor del Departamento de Matemática Aplicada a la Ingeniería Aeroespacial. Fundador de Kerox Tech, startup de soluciones de IA para los sectores aeroespacial y de la salud.</p>
+          </article>
+          <article class="person">
+            <div class="person-head"><div class="avatar" aria-hidden="true">SL</div><div><h3>Soledad Le Clainche Martínez</h3><div class="role">Profesora · ETSIAE-UPM</div></div></div>
+            <p>Investiga en dinámica de fluidos y en métodos matemáticos e IA para ingeniería aeronáutica, mecánica y medicina. Lidera el grupo ModelFLOWs y figura entre el 2% de los mejores científicos del mundo.</p>
+          </article>
+          <article class="person">
+            <div class="person-head"><div class="avatar" aria-hidden="true">EF</div><div><h3>Esteban Ferrer Vaccarezza</h3><div class="role">Catedrático · ETSIAE-UPM</div></div></div>
+            <p>Doctor por la Universidad de Oxford, con más de 20 años en técnicas numéricas para fluidos. Dirige un equipo de 15 personas y trabaja en aprendizaje automático para aeronáutica y turbinas eólicas.</p>
+          </article>
+          <article class="person">
+            <div class="person-head"><div class="avatar" aria-hidden="true">EV</div><div><h3>Eusebio Valero Sánchez</h3><div class="role">Catedrático · ETSIAE-UPM</div></div></div>
+            <p>Doctor en Ingeniería Aeroespacial por la UPM. Miembro del grupo Métodos y Aplicaciones Numéricas a la Tecnología Aeroespacial y del Centro de Investigación en Simulación Computacional.</p>
+          </article>
+          <article class="person">
+            <div class="person-head"><div class="avatar" aria-hidden="true">JV</div><div><h3>Javier de Vicente Buendía</h3><div class="role">Profesor Titular · ETSIAE-UPM</div></div></div>
+            <p>Profesor del Departamento de Matemática Aplicada a la Ingeniería Aeroespacial. Miembro del grupo Métodos y Aplicaciones Numéricas a la Tecnología Aeroespacial y del Centro de Investigación en Simulación Computacional.</p>
+          </article>
+          <article class="person">
+            <div class="person-head"><div class="avatar" aria-hidden="true">FG</div><div><h3>Francisco Giral Ceballo</h3><div class="role">Ingeniero de ML · Kerox Tech</div></div></div>
+            <p>Doctorando en IA en la UPM. Ha colaborado con Airbus en proyectos de aprendizaje por refuerzo y modelado para robótica y vehículos autónomos. Investiga en modelado generativo aplicado a simulación científica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREINSCRIPCIÓN -->
+    <section class="cta-band" id="preinscripcion" aria-labelledby="cta-h">
+      <div class="container cta-grid">
+        <div>
+          <span class="kicker">Plazo abierto desde ya</span>
+          <h2 id="cta-h">Reserva tu plaza en la edición 2027</h2>
+          <p>La preinscripción se realiza en la página oficial del título en la Universidad Politécnica de Madrid.</p>
+          <div class="cta-actions">
+            <a class="btn btn-dark" href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/TitulosPropios/DiplomaExperto?id=1400&amp;fmt=detail" target="_blank" rel="noopener">
+              Ir a la preinscripción
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="btn btn-outline-dark" href="#contacto">Tengo dudas</a>
+          </div>
+        </div>
+        <div class="summary">
+          <dl>
+            <div><dt>Titulación</dt><dd>Título de Experto UPM</dd></div>
+            <div><dt>Créditos</dt><dd>15 ECTS · 90 horas</dd></div>
+            <div><dt>Fechas</dt><dd>Febrero – mayo 2027 (estimadas)</dd></div>
+            <div><dt>Horario</dt><dd>Martes y jueves, 16:00–19:00</dd></div>
+            <div><dt>Modalidad</dt><dd>Online, clases grabadas</dd></div>
+            <div><dt>Precio</dt><dd>1.500 €</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-h">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Preguntas frecuentes</span>
+          <h2 id="faq-h">Antes de preinscribirte</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Necesito saber programar?</summary>
+            <p>No. El primer módulo enseña Python desde cero, tanto para quienes no lo han usado nunca como para quienes quieren actualizar sus conocimientos.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si no puedo asistir a alguna clase en directo?</summary>
+            <p>Todas las clases se graban, así que puedes verlas más tarde. Las sesiones en directo son los martes y jueves de 16:00 a 19:00.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se evalúa?</summary>
+            <p>Exclusivamente mediante trabajos prácticos relacionados con problemas reales a los que se enfrentan los profesionales del sector.</p>
+          </details>
+          <details>
+            <summary>¿A quién va dirigido?</summary>
+            <p>A estudiantes de máster y a profesionales del sector aeroespacial y de la ingeniería que quieran iniciarse o profundizar en la inteligencia artificial.</p>
+          </details>
+          <details>
+            <summary>¿Qué titulación obtengo?</summary>
+            <p>El Título de Experto en Inteligencia Artificial para la Ingeniería Aeroespacial de la Universidad Politécnica de Madrid, con 15 créditos ECTS.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto cuesta y cómo me preinscribo?</summary>
+            <p>El precio es de 1.500 €. La preinscripción se hace en la <a href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/TitulosPropios/DiplomaExperto?id=1400&amp;fmt=detail" target="_blank" rel="noopener">página oficial del título en la UPM</a>. Para dudas sobre trámites o tasas, escribe a la secretaría del título.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-alt" id="contacto" aria-labelledby="contacto-h">
+      <div class="container contact-grid">
+        <div class="section-head" style="margin-bottom: 0">
+          <span class="kicker">Contacto</span>
+          <h2 id="contacto-h">¿Tienes alguna duda?</h2>
+          <p>Para información sobre trámites administrativos, preinscripción, matrícula o tasas, contacta con la secretaría del título.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Teresa García Llamas</h3>
+          <p class="role">Secretaría del título</p>
+          <ul class="contact-list">
+            <li><a href="mailto:tere.garcia@upm.es"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>tere.garcia@upm.es</a></li>
+            <li><a href="tel:+34910675837"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>910 67 58 37</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-        <h2>El Título</h2>
-        <p>El <strong>Título de Experto en Inteligencia Artificial para la Ingeniería Aeroespacial</strong> tiene como objetivo formar a los estudiantes de master y profesionales del sector interesados en iniciarse y profundizar en las nuevas tecnologías de Inteligencia Artificial que están revolucionando todos los campos de la ingeniería.</p>
-        <p>El título consta de <strong>15 créditos ECTS</strong> (90 horas) y está dividido en dos bloques: <strong>Fundamentos</strong> y <strong>Aplicaciones</strong>. Este título te aportará las bases y conocimientos necesarios para afrontar los retos que la industria te ofrecerá en problemas reales a través del uso de una metodología basada en la práctica y las aplicaciones. Las fechas estimadas para esta edición del curso serán de <strong>febrero de 2027 a mayo de 2027</strong>. La impartición será de forma <strong>ONLINE</strong>.</p>
-
-        <h2>Aplicación al Mercado Laboral</h2>
-        <p>Este curso está diseñado con un <strong>enfoque práctico y orientado al mercado laboral</strong>, donde la <strong>evaluación se realizará exclusivamente a través de trabajos</strong> relacionados con problemas reales que los profesionales enfrentan en la industria. En el contexto de la actual revolución de la inteligencia artificial, los estudiantes trabajarán en proyectos que simulan retos auténticos del sector de la ingeniería.</p>
-        <p>A través de esta metodología, adquirirán los conocimientos y habilidades necesarios para integrarse en proyectos de IA en áreas como diseño aeronáutico, simulación avanzada, optimización de estructuras y sistemas, y análisis de datos complejos. Además, el curso abre las puertas a colaborar en proyectos innovadores de empresas líderes como Airbus, GMV, Sener Aeroespacial, Indra, y múltiples startups que están impulsando la innovación en inteligencia artificial aplicada. Este enfoque garantiza que los participantes no solo dominen los fundamentos y aplicaciones de la IA, sino que también estén preparados para formar parte de equipos multidisciplinarios que lideran la transformación del sector.</p>
-        
-        <h2>Bloque de Fundamentos</h2>
-        <div class="module">
-            <h3>1. Python para Ciencia de Datos (2 ECTS)</h3>
-            <p>Este módulo está diseñado tanto para quienes no tienen experiencia previa con Python como para quienes buscan actualizar sus conocimientos. Python es el lenguaje más utilizado en el mundo de la Ciencia de Datos e Inteligencia Artificial, gracias a su versatilidad y a la gran cantidad de librerías disponibles.</p>
-            <p>Aprenderás las bases del lenguaje Python y su uso en análisis y manipulación de datos utilizando herramientas como NumPy, Pandas, Polars y SciPy. También trabajaremos con Matplotlib y Seaborn para crear visualizaciones, y exploraremos cómo estas herramientas son fundamentales para resolver problemas científicos y de ingeniería.</p>
+      <div class="footer-top">
+        <div class="footer-logos">
+          <img src="assets/img/upm-logo.png" alt="Universidad Politécnica de Madrid" width="112" height="52">
+          <img src="assets/img/etsiae-logo.png" alt="ETSIAE - Escuela Técnica Superior de Ingeniería Aeronáutica y del Espacio" width="116" height="52">
         </div>
-
-        <div class="module">
-            <h3>2. Introducción al Machine Learning (Aprendizaje Automático) (2 ECTS)</h3>
-            <p>El Machine Learning (Aprendizaje Automático) es la base de lo que hoy conocemos como Inteligencia Artificial. En este módulo aprenderás cómo los modelos de Machine Learning utilizan datos para identificar patrones, realizar predicciones y automatizar tareas complejas.</p>
-            <p>Abordaremos conceptos clave como regresión y clasificación, así como algoritmos base como los árboles de decisión, aprendiendo a implementarlos con la librería scikit-learn. Este módulo también incluye ejercicios prácticos para que puedas aplicar estos conceptos a problemas reales en ingeniería.</p>
-        </div>
-
-        <div class="module">
-            <h3>3. Introducción al Deep Learning (Aprendizaje Profundo) (2 ECTS)</h3>
-            <p>El Deep Learning (Aprendizaje Profundo) es una rama avanzada del Machine Learning que utiliza redes neuronales profundas para resolver problemas complejos, como el reconocimiento de imágenes, el análisis de texto y la predicción de series temporales.</p>
-            <p>En este módulo explorarás conceptos fundamentales de las redes neuronales, incluidas las Redes Neuronales Convolucionales (CNN) para visión por computador y las Redes Neuronales Recurrentes (RNN) para datos secuenciales. Usaremos PyTorch, una de las librerías más populares en la industria, para implementar y entrenar estos modelos.</p>
-        </div>
-
-        <h2>Bloque de Aplicaciones</h2>
-        <div class="module">
-            <h3>4. IA para Modelado y Simulación (3 ECTS)</h3>
-            <p>La Inteligencia Artificial está transformando disciplinas tradicionales de la ingeniería como la Dinámica de Fluidos Computacional (CFD) y los Métodos de Elementos Finitos (FEM). Estas técnicas permiten realizar simulaciones más rápidas y precisas, optimizando recursos computacionales.</p>
-            <p>En este módulo aprenderás cómo utilizar modelos de IA para mejorar simulaciones científicas, desde acelerar cálculos hasta modelar fenómenos complejos. Trabajarás en casos prácticos relevantes para la ingeniería.</p>
-        </div>
-
-        <div class="module">
-            <h3>5. Deep Reinforcement Learning (Aprendizaje por Refuerzo) (3 ECTS)</h3>
-            <p>El Aprendizaje por Refuerzo Profundo (Deep Reinforcement Learning) combina el aprendizaje profundo con técnicas de decisión autónoma, permitiendo que sistemas inteligentes aprendan a interactuar con su entorno de forma óptima.</p>
-            <p>En este módulo explorarás aplicaciones prácticas como la navegación autónoma de UAVs, el control de posición de aerogeneradores o la conducción autónoma. Sentaremos las bases de los algoritmos más usados en la actualidad, trabajando con entornos simulados para resolver problemas reales.</p>
-        </div>
-
-        <div class="module">
-            <h3>6. IA Generativa (3 ECTS)</h3>
-            <p>La IA Generativa es una de las áreas más innovadoras de la inteligencia artificial, con aplicaciones como la creación de imágenes, textos y simulaciones. En este módulo aprenderás sobre arquitecturas avanzadas como Transformers (base de ChatGPT) y modelos de difusión (como Stable Diffusion o Midjourney).</p>
-            <p>Además, explorarás técnicas prácticas como prompting, integración de RAG (Retrieval Augmented Generation) y el uso de LangChain para resolver problemas en distintos campos de la ingeniería.</p>
-        </div>
+        <ul class="footer-nav">
+          <li><a href="#titulo">El título</a></li>
+          <li><a href="#programa">Programa</a></li>
+          <li><a href="#profesorado">Profesorado</a></li>
+          <li><a href="#preinscripcion">Preinscripción</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>Título de Experto en Inteligencia Artificial para la Ingeniería Aeroespacial</span>
+        <span>Universidad Politécnica de Madrid · ETSIAE</span>
+      </div>
     </div>
+  </footer>
 
-    <footer>
-        <p>&copy; Curso de Inteligencia Artificial para la Ingeniería Aeroespacial</p>
-    </footer>
+  <script>
+    // Menú móvil
+    (function () {
+      var header = document.querySelector('.site-header');
+      var toggle = document.querySelector('.nav-toggle');
+      toggle.addEventListener('click', function () {
+        var open = header.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      });
+      document.querySelectorAll('.main-nav a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          header.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+
+    // Vídeos: solo se reproducen cuando están en pantalla (y nunca si el usuario prefiere menos movimiento)
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var videos = document.querySelectorAll('video');
+      if (reduce || !('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting) { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else { v.pause(); }
+        });
+      }, { threshold: 0.25 });
+      videos.forEach(function (v) { io.observe(v); });
+    })();
+  </script>
 </body>
 </html>
-
-
-
-
